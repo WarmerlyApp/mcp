@@ -200,12 +200,11 @@ A browser opens to sign in on first connect. Delete `~/.mcp-auth/` to sign in ag
 
 | Area | Tools |
 | --- | --- |
-| Account and docs | `get_account_overview`, `search_docs`, `read_doc`, `get_connect_mailbox_link` |
+| Account and docs | `get_account_overview`, `list_workspaces`, `switch_workspace`, `search_docs`, `read_doc`, `get_connect_mailbox_link` |
 | Mailboxes and deliverability | `list_mailboxes`, `get_mailbox_health`, `set_warmup`, `update_mailbox_settings`, `check_domain`, `run_placement_test` |
 | Leads and email data | `search_leads`, `count_leads`, `verify_email`, `find_email`, `get_find_email_result`, `suppress_emails` |
-| Campaigns | `list_campaigns`, `get_campaign`, `create_campaign`, `set_campaign_sequence`, `update_campaign_settings`, `add_leads`, `add_leads_from_search`, `launch_campaign`, `pause_campaign`, `resume_campaign`, `get_campaign_stats` |
+| Campaigns | `list_campaigns`, `get_campaign`, `create_campaign`, `set_campaign_sequence`, `update_campaign_settings`, `add_leads`, `add_leads_from_search`, `prepare_campaign_launch`, `pause_campaign`, `get_campaign_stats` |
 | Inbox | `list_conversations`, `get_conversation`, `draft_reply`, `send_reply`, `categorize_message` |
-| Transactional email | `list_sending_domains`, `list_transactional_emails`, `get_transactional_email`, `send_transactional_email` |
 
 Full descriptions: [docs.warmerly.com/ai](https://docs.warmerly.com/ai#tools).
 
