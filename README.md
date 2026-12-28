@@ -18,6 +18,7 @@ https://app.warmerly.com/api/mcp
 <p align="center">
   <a href="https://cursor.com/en/install-mcp?name=warmerly&config=eyJ1cmwiOiJodHRwczovL2FwcC53YXJtZXJseS5jb20vYXBpL21jcCJ9"><img alt="Add to Cursor" src="https://cursor.com/deeplink/mcp-install-dark.svg" height="32"></a>
   <a href="https://vscode.dev/redirect/mcp/install?name=warmerly&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fapp.warmerly.com%2Fapi%2Fmcp%22%7D"><img alt="Install in VS Code" src="https://img.shields.io/badge/VS_Code-Install_Server-0098FF?style=for-the-badge&logo=visualstudiocode&logoColor=white" height="32"></a>
+  <a href="https://www.tensorblock.co/mcp/servers/github-warmerlyapp-mcp-efd7b293"><img src="https://mcp-index.tensorblock.co/v1/servers/github-warmerlyapp-mcp-efd7b293/badge.svg" alt="Indexed on TensorBlock MCP Index" /></a>
 </p>
 
 A remote [Model Context Protocol](https://modelcontextprotocol.io) server (streamable HTTP, OAuth 2.1).
