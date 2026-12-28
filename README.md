@@ -110,8 +110,7 @@ Bridge with [mcp-remote](https://github.com/geelen/mcp-remote):
 
 ## Use a key
 
-**Claude Code and Codex need a key for now:** signing in from them doesn't work yet. Use a key too if any
-other app, such as VS Code, opens a page that says "This app can't connect to Warmerly".
+Use a key when you can't sign in from a browser, or when you want an app to do less than you can.
 
 An owner or admin makes the key in Warmerly, under [API and MCP](https://my.warmerly.com/app/api).
 Choose the least it needs: **Read only**, **Read and change**, or **Read, change and send**.
@@ -128,8 +127,9 @@ claude mcp add --transport http warmerly https://api.warmerly.com/mcp --header "
 This saves the key in your Claude Code settings on this computer. In PowerShell, write
 `$env:WARMERLY_API_KEY` instead of `$WARMERLY_API_KEY`.
 
-The [Claude plugin](https://github.com/WarmerlyApp/claude-plugin) still connects to the old dashboard, so
-skip it if you use the new one.
+To sign in instead, use `claude mcp add --transport http warmerly https://my.warmerly.com/api/v2/mcp`, then run
+`/mcp` inside Claude Code. The [Claude plugin](https://github.com/WarmerlyApp/claude-plugin) does this for you
+and adds three skills.
 </details>
 
 <details>
@@ -137,6 +137,13 @@ skip it if you use the new one.
 
 ```bash
 codex mcp add warmerly --url https://api.warmerly.com/mcp --bearer-token-env-var WARMERLY_API_KEY
+```
+
+To sign in instead:
+
+```bash
+codex mcp add warmerly --url https://my.warmerly.com/api/v2/mcp
+codex mcp login warmerly
 ```
 </details>
 
