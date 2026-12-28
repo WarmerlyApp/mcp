@@ -3,7 +3,7 @@
   "name": "com.warmerly/warmerly",
   "title": "Warmerly",
   "description": "Cold email outreach: find leads, launch campaigns, fix deliverability, answer replies.",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "websiteUrl": "https://warmerly.com/ai",
   "repository": {
     "url": "https://github.com/WarmerlyApp/mcp",
@@ -13,13 +13,15 @@
     {
       "src": "https://warmerly.com/brand/mascot/fox-512.png",
       "mimeType": "image/png",
-      "sizes": ["512x512"]
+      "sizes": [
+        "512x512"
+      ]
     }
   ],
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://app.warmerly.com/api/mcp"
+      "url": "https://my.warmerly.com/api/v2/mcp"
     }
   ]
 }
