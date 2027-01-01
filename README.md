@@ -5,11 +5,18 @@
 <h1 align="center">Warmerly MCP server</h1>
 
 <p align="center">
-  Connect your AI app to Warmerly.<br>
+  Ask ChatGPT, Claude, Cursor or another AI app to check your mailboxes, build cold email campaigns and help with replies.<br>
   <a href="https://warmerly.com/ai">Website</a> ·
   <a href="https://warmerly.com/docs/ai">Docs</a> ·
   <a href="https://warmerly.com/docs/v2">API reference</a>
 </p>
+
+<p align="center">
+  <img src="docs/readme/overview.webp" alt="The Warmerly dashboard overview with demo data: inbox placement, delivered, replies and emails sent per day" width="100%">
+</p>
+<p align="center"><sub>The Warmerly dashboard with demo data, from <a href="https://warmerly.com">warmerly.com</a></sub></p>
+
+Your app connects to one of these two addresses:
 
 ```text
 Sign in:       https://my.warmerly.com/api/v2/mcp
@@ -82,7 +89,7 @@ Then find Warmerly in the app's list of MCP servers and sign in.
 Since 18 June 2026, Google keeps Gemini CLI for Gemini Code Assist Standard and Enterprise licences and
 paid API keys. It no longer works with a free personal account, Google AI Pro or Google AI Ultra.
 
-Install the [extension](https://github.com/WarmerlyApp/gemini-extension), or add just the server:
+Install the [extension](https://github.com/tsvtnv/gemini-extension), or add just the server:
 
 ```bash
 gemini mcp add --transport http --scope user warmerly https://my.warmerly.com/api/v2/mcp
@@ -128,7 +135,7 @@ This saves the key in your Claude Code settings on this computer. In PowerShell,
 `$env:WARMERLY_API_KEY` instead of `$WARMERLY_API_KEY`.
 
 To sign in instead, use `claude mcp add --transport http warmerly https://my.warmerly.com/api/v2/mcp`, then run
-`/mcp` inside Claude Code. The [Claude plugin](https://github.com/WarmerlyApp/claude-plugin) does this for you
+`/mcp` inside Claude Code. The [Claude plugin](https://github.com/tsvtnv/claude-plugin) does this for you
 and adds three skills.
 </details>
 
@@ -244,7 +251,7 @@ https://app.warmerly.com/api/mcp
 ```
 
 If it's already connected, there is nothing to change. The setup steps and tool names for it are in the
-[old version of this page](https://github.com/WarmerlyApp/mcp/tree/old-dashboard). On the old address, an
+[old version of this page](https://github.com/tsvtnv/mcp/tree/old-dashboard). On the old address, an
 AI app can't launch or resume a campaign: you do that yourself.
 
 **When your workspace moves**, remove Warmerly from your AI app and add it again with the new address. The
